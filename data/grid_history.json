@@ -1,0 +1,375 @@
+{
+  "updatedAt": "2026-12-26T15:06:49.177Z",
+  "matches": [
+    {
+      "id": "m1",
+      "opponent": "Team A (Scrim Sample)",
+      "tournament": "Spring Split Prep",
+      "patch": "15.4",
+      "side": "Blue",
+      "result": "Win",
+      "durationMin": 29.4,
+      "goldDiff15": 1840,
+      "drakesControlled": 4,
+      "grubsControlled": 5,
+      "baronsControlled": 1,
+      "firstTowerPct": 100,
+      "visionScorePerMin": 2.38,
+      "macroRating": 84,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-20T10:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.2,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "First 3 Void Grubs secured after mid priority"
+        },
+        {
+          "minute": 8.5,
+          "type": "Dragon",
+          "team": "Blue",
+          "note": "Infernal Drake control"
+        },
+        {
+          "minute": 11.4,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "2 Grubs traded for bot pressure"
+        },
+        {
+          "minute": 13.8,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Top outer turret taken with grub buff"
+        },
+        {
+          "minute": 15.1,
+          "type": "RiftHerald",
+          "team": "Blue",
+          "note": "Herald deployed mid lane"
+        },
+        {
+          "minute": 20.6,
+          "type": "Dragon",
+          "team": "Blue",
+          "note": "Soul point contest won"
+        },
+        {
+          "minute": 23.4,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Uncontested Baron setup via river vision"
+        },
+        {
+          "minute": 26.8,
+          "type": "Inhibitor",
+          "team": "Blue",
+          "note": "Mid + bot inhibitors broken"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "opponent": "Team B (Scrim Sample)",
+      "tournament": "Spring Split Prep",
+      "patch": "15.4",
+      "side": "Red",
+      "result": "Loss",
+      "durationMin": 34.8,
+      "goldDiff15": -920,
+      "drakesControlled": 1,
+      "grubsControlled": 2,
+      "baronsControlled": 0,
+      "firstTowerPct": 0,
+      "visionScorePerMin": 2.02,
+      "macroRating": 61,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-21T10:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.6,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Opponent contested river first"
+        },
+        {
+          "minute": 9.2,
+          "type": "Dragon",
+          "team": "Red",
+          "note": "Cloud Drake cross-map trade"
+        },
+        {
+          "minute": 14.3,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Bot lane dive forced outer turret"
+        },
+        {
+          "minute": 24.5,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Lost vision control around pit"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "opponent": "Team C (Scrim Sample)",
+      "tournament": "Regional Qualifier",
+      "patch": "15.4",
+      "side": "Blue",
+      "result": "Win",
+      "durationMin": 27.1,
+      "goldDiff15": 2450,
+      "drakesControlled": 3,
+      "grubsControlled": 6,
+      "baronsControlled": 1,
+      "firstTowerPct": 100,
+      "visionScorePerMin": 2.54,
+      "macroRating": 89,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-22T10:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.1,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Clean 3-0 first grub spawn"
+        },
+        {
+          "minute": 7.9,
+          "type": "Dragon",
+          "team": "Blue",
+          "note": "Ocean Drake soloed on tempo"
+        },
+        {
+          "minute": 11.2,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Full 6-grub lock completed"
+        },
+        {
+          "minute": 12.6,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Fast mid siege"
+        },
+        {
+          "minute": 21.8,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Snowball Baron finish"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "opponent": "Team D (Scrim Sample)",
+      "tournament": "Regional Qualifier",
+      "patch": "15.3",
+      "side": "Red",
+      "result": "Win",
+      "durationMin": 36.2,
+      "goldDiff15": -310,
+      "drakesControlled": 3,
+      "grubsControlled": 3,
+      "baronsControlled": 2,
+      "firstTowerPct": 0,
+      "visionScorePerMin": 2.41,
+      "macroRating": 78,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-22T16:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 7.1,
+          "type": "Dragon",
+          "team": "Blue",
+          "note": "Early mountain conceded"
+        },
+        {
+          "minute": 14.9,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Held bot turret until 14:54"
+        },
+        {
+          "minute": 22.8,
+          "type": "Baron",
+          "team": "Red",
+          "note": "Flip won after Azir shuffle"
+        },
+        {
+          "minute": 31.4,
+          "type": "Baron",
+          "team": "Red",
+          "note": "Second Baron closed series"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "opponent": "Team E (Scrim Sample)",
+      "tournament": "Scrim Block 04",
+      "patch": "15.3",
+      "side": "Blue",
+      "result": "Win",
+      "durationMin": 31,
+      "goldDiff15": 1120,
+      "drakesControlled": 4,
+      "grubsControlled": 4,
+      "baronsControlled": 1,
+      "firstTowerPct": 100,
+      "visionScorePerMin": 2.29,
+      "macroRating": 80,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-23T12:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.4,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Two early grubs taken"
+        },
+        {
+          "minute": 10.2,
+          "type": "Dragon",
+          "team": "Blue",
+          "note": "Hextech Drake secured"
+        },
+        {
+          "minute": 14.1,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Top tower rotation"
+        },
+        {
+          "minute": 24.9,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Clean post-pick Baron"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "opponent": "Team F (Scrim Sample)",
+      "tournament": "Scrim Block 04",
+      "patch": "15.3",
+      "side": "Red",
+      "result": "Loss",
+      "durationMin": 26.5,
+      "goldDiff15": -2140,
+      "drakesControlled": 1,
+      "grubsControlled": 1,
+      "baronsControlled": 0,
+      "firstTowerPct": 0,
+      "visionScorePerMin": 1.88,
+      "macroRating": 53,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-24T12:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.3,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Early skirmish loss"
+        },
+        {
+          "minute": 12.2,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Bot lane turret lost early"
+        },
+        {
+          "minute": 21.3,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Opponent accelerated end"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "opponent": "Team G (Scrim Sample)",
+      "tournament": "Playoff Simulation",
+      "patch": "15.4",
+      "side": "Blue",
+      "result": "Win",
+      "durationMin": 32.7,
+      "goldDiff15": 940,
+      "drakesControlled": 3,
+      "grubsControlled": 5,
+      "baronsControlled": 1,
+      "firstTowerPct": 100,
+      "visionScorePerMin": 2.46,
+      "macroRating": 82,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-25T10:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.5,
+          "type": "VoidGrub",
+          "team": "Blue",
+          "note": "Strong river control"
+        },
+        {
+          "minute": 13.7,
+          "type": "FirstTower",
+          "team": "Blue",
+          "note": "Mid outer cracked"
+        },
+        {
+          "minute": 25.4,
+          "type": "Baron",
+          "team": "Blue",
+          "note": "Side wave bait executed"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "opponent": "Team H (Scrim Sample)",
+      "tournament": "Playoff Simulation",
+      "patch": "15.4",
+      "side": "Red",
+      "result": "Win",
+      "durationMin": 33.4,
+      "goldDiff15": 620,
+      "drakesControlled": 4,
+      "grubsControlled": 4,
+      "baronsControlled": 1,
+      "firstTowerPct": 100,
+      "visionScorePerMin": 2.35,
+      "macroRating": 85,
+      "provenance": "illustrative_sample",
+      "ingestedAt": "2026-12-25T15:00:00.000Z",
+      "objectiveTimeline": [
+        {
+          "minute": 6.8,
+          "type": "VoidGrub",
+          "team": "Red",
+          "note": "Counter-jungled opening wave"
+        },
+        {
+          "minute": 9,
+          "type": "Dragon",
+          "team": "Red",
+          "note": "Stacked early drakes"
+        },
+        {
+          "minute": 14.2,
+          "type": "FirstTower",
+          "team": "Red",
+          "note": "First brick secured bot"
+        },
+        {
+          "minute": 26.2,
+          "type": "Baron",
+          "team": "Red",
+          "note": "Soul + Baron double threat"
+        }
+      ]
+    }
+  ]
+}

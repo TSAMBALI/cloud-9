@@ -1,0 +1,24 @@
+{
+  "project": "LLM_AGENT_SUITE — Championship Intelligence Console",
+  "competition": "Cloud9 x JetBrains: Sky's The Limit Hackathon 2026",
+  "category": "Category 2 — LoL Macro Scouting & Draft Management System",
+  "recommendedIdes": ["WebStorm", "IntelliJ IDEA", "JetBrains Air"],
+  "agentGuidelines": ".junie/guidelines.md",
+  "entrypoints": {
+    "server": "server.ts",
+    "gridPipeline": "server/grid/",
+    "client": "src/App.tsx",
+    "analyticsStudio": "src/components/AnalyticsStudio.tsx",
+    "draftStudio": "src/components/DraftStudio.tsx"
+  },
+  "verification": {
+    "typecheck": "npm run lint",
+    "build": "npm run build"
+  },
+  "envPlaceholders": ["GEMINI_API_KEY", "GRID_API_KEY", "QLOO_API_KEY", "VITE_GOOGLE_MAPS_API_KEY"],
+  "policies": {
+    "requireHumanReviewForAiOutputs": true,
+    "labelSimulatedDataExplicitly": true,
+    "enforceServerSideSecretsOnly": true
+  }
+}

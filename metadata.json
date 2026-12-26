@@ -1,0 +1,6 @@
+{
+  "name": "LLM_AGENT_SUITE — Championship Intelligence Console",
+  "description": "Unified esports scouting, Fearless Draft management, multi-agent reasoning, 3D MetaXR town simulation, GeoMap node analytics, and strategic intelligence console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
